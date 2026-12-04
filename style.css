@@ -1,0 +1,11 @@
+body{font-family:Arial,sans-serif; background:#f8f9fa; margin:0;}
+nav{background:#222; color:white; display:flex; justify-content:space-between; padding:15px 20px; align-items:center;}
+nav a{color:white; text-decoration:none; margin-left:15px;}
+nav a:hover{color:#ff9a00;}
+.hero{background:linear-gradient(90deg, #ff6b00, #ff9a00); color:white; text-align:center; padding:80px 20px;}
+.hero h1{font-size:42px;}
+.hero button{padding:12px 25px; background:white; color:#ff6b00; border:none; border-radius:20px; font-weight:bold; cursor:pointer;}
+.card{border-radius:14px; box-shadow:0 4px 15px rgba(0,0,0,0.1); background:white; overflow:hidden; text-align:center; padding-bottom:15px; margin-bottom:20px;}
+.card img{height:200px; object-fit:cover; width:100%;}
+.page-title{background:#ff6b00; color:white; text-align:center; padding:40px;}
+footer{background:#222; color:white; text-align:center; padding:15px; margin-top:20px;}
